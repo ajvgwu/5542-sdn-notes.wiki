@@ -4,11 +4,11 @@ The following table describes how we implement various low-level actions on the 
 
 | Action | Description | Analogue in libvirt/Xen |
 |---|---|---|
-| [Start VM](vmware-esxi-actions/start-vm) | start a given VM that is currently stopped | `virsh start <dom>` / `xl create <dom>` |
-| [Restart VM](vmware-esxi-actions/restart-vm) | restart a given VM that is currently running | `virsh reboot <dom>` / `xl reboot <dom>` |
-| [Stop VM](vmware-esxi-actions/stop-vm) | stop a given VM that is currently running | `virsh shutdown <dom>` / `xl shutdown <dom>` |
-| [Force-stop VM](vmware-esxi-actions/force-stop-vm) | restart a given VM that is currently running | `virsh destroy <dom>` / `xl destroy <dom>` |
-| [Clone VM](vmware-esxi-actions/clone-vm) | create a new VM, given an existing image template | `virt-clone --original <dom> --name <new> --file <newfile.qcow2>` |
+| [Start VM](vmware-esxi-action-start-vm) | start a given VM that is currently stopped | `virsh start <dom>` / `xl create <dom>` |
+| [Restart VM](vmware-esxi-action-restart-vm) | restart a given VM that is currently running | `virsh reboot <dom>` / `xl reboot <dom>` |
+| [Stop VM](vmware-esxi-action-stop-vm) | stop a given VM that is currently running | `virsh shutdown <dom>` / `xl shutdown <dom>` |
+| [Force-stop VM](vmware-esxi-action-force-stop-vm) | restart a given VM that is currently running | `virsh destroy <dom>` / `xl destroy <dom>` |
+| [Clone VM](vmware-esxi-action-clone-vm) | create a new VM, given an existing image template | `virt-clone --original <dom> --name <new> --file <newfile.qcow2>` |
 
 ## References
 
