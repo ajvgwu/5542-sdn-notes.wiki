@@ -9,13 +9,13 @@ The following table describes how we implement various low-level actions on the 
 | [Stop VM](vmware-esxi-action-stop-vm) | stop a given VM that is currently running | `virsh shutdown <dom>` / `xl shutdown <dom>` |
 | [Force-stop VM](vmware-esxi-action-force-stop-vm) | restart a given VM that is currently running | `virsh destroy <dom>` / `xl destroy <dom>` |
 | [Clone VM](vmware-esxi-action-clone-vm) | create a new VM, given an existing image template | `virt-clone --original <dom> --name <new> --file <newfile.qcow2>` |
-| [Add VCPU](vmware-esxi-action-add-vcpu) | `TODO: description` | [Reference](https://earlruby.org/2014/05/increase-a-vms-vcpu-count-with-virsh/) |
-| [Remove VCPU](vmware-esxi-action-remove-vcpu) | `TODO: description` | [Reference](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/virtualization_administration_guide/sub-sect-displaying_per_guest_virtual_machine_information-configuring_virtual_cpu_count) |
-| [Increase memory](vmware-esxi-action-increase-mem) | `TODO: description` | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` |
-| [Decrease memory](vmware-esxi-action-decrease-mem) | `TODO: description` | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` |
-| [Add switch link](vmware-esxi-action-add-switch-link) | `TODO: description` | N/A |
-| [Remove switch link](vmware-esxi-action-remove-switch-link) | `TODO: description` | N/A |
-| [Move host network interface](vmware-esxi-action-move-host-netif) | `TODO: description` | N/A |
+| [Add VCPU](vmware-esxi-action-add-vcpu) | add VCPU(s) to a running VM, or increase the configured number of VCPUs of a stopped VM | [Reference](https://earlruby.org/2014/05/increase-a-vms-vcpu-count-with-virsh/) |
+| [Remove VCPU](vmware-esxi-action-remove-vcpu) | remove VCPU(s) from a running VM, or decrease the configured number of VCPUs of a stopped VM | [Reference](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/virtualization_administration_guide/sub-sect-displaying_per_guest_virtual_machine_information-configuring_virtual_cpu_count) |
+| [Increase memory](vmware-esxi-action-increase-mem) | increase memory for a running VM, or increase the configured memory of a stopped VM | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` |
+| [Decrease memory](vmware-esxi-action-decrease-mem) | decrease memory for a running VM, or decrease the configured memory of a stopped VM | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` |
+| [Add switch link](vmware-esxi-action-add-switch-link) | add an additional network link for a Switch VM (e.g., add a new port group for the Switch's VMware switch, configured with the next available VLAN ID) | N/A |
+| [Remove switch link](vmware-esxi-action-remove-switch-link) | remove an existing port group / VLAN and its corresponding network link from the given Switch VM | N/A |
+| [Move host network interface](vmware-esxi-action-move-host-netif) | move a host VM's network interface from one port group (i.e., VMware switch and VLAN ID) to another | N/A |
 
 ## References
 
