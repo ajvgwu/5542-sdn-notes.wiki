@@ -1,5 +1,3 @@
-# Low-level actions in VMware ESXi
-
 The following table describes how we implement various low-level actions on the VMware ESXi hypervisor platform. The table also provides a reference for how a similar action could be achieved using libvirt/Xen. Click on a link in the "Action" column to view/edit the documentation for that action.
 
 | Action | Description | Analogue in libvirt/Xen |
