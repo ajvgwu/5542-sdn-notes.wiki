@@ -11,8 +11,8 @@ The following table describes how we implement various low-level actions on the 
 | [Clone VM](vmware-esxi-action-clone-vm) | create a new VM, given an existing image template | `virt-clone --original <dom> --name <new> --file <newfile.qcow2>` |
 | [Add VCPU](vmware-esxi-action-add-vcpu) | `TODO: description` | [Reference](https://earlruby.org/2014/05/increase-a-vms-vcpu-count-with-virsh/) |
 | [Remove VCPU](vmware-esxi-action-remove-vcpu) | `TODO: description` | [Reference](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/virtualization_administration_guide/sub-sect-displaying_per_guest_virtual_machine_information-configuring_virtual_cpu_count) |
-| [Increase memory](vmware-esxi-action-increase-mem) | `TODO: description` | `virsh setmem <dom> <mem> [--config | --live]` / `xl mem-set <dom> <mem>` |
-| [Decrease memory](vmware-esxi-action-decrease-mem) | `TODO: description` | `virsh setmem <dom> <mem> [--config | --live]` / `xl mem-set <dom> <mem>` |
+| [Increase memory](vmware-esxi-action-increase-mem) | `TODO: description` | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` |
+| [Decrease memory](vmware-esxi-action-decrease-mem) | `TODO: description` | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` |
 | [Add switch link](vmware-esxi-action-add-switch-link) | `TODO: description` | N/A |
 | [Remove switch link](vmware-esxi-action-remove-switch-link) | `TODO: description` | N/A |
 | [Move host network interface](vmware-esxi-action-move-host-netif) | `TODO: description` | N/A |
