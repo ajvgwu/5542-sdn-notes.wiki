@@ -26,7 +26,7 @@ The following table describes how we implement various low-level actions on the 
 
 ## **Notes**
 
-VmWare <vmid> can be obtained via **vim-cmd vmsvc/getallvms** command
+VmWare `<vmid>` can be obtained via **vim-cmd vmsvc/getallvms** command
 
 ## VmWare clone instructions
 
