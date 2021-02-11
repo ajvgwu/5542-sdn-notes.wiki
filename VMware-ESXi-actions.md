@@ -22,3 +22,20 @@ The following table describes how we implement various low-level actions on the 
 1. [virsh manpage](https://manpages.ubuntu.com/manpages/bionic/man1/virsh.1.html)
 2. [xl manpage](https://manpages.ubuntu.com/manpages/bionic/man1/xl.1.html)
 3. [virt-clone manpage](https://manpages.ubuntu.com/manpages/bionic/man1/virt-clone.1.html)
+4. [vim-cmd commands](http://mosab-shaker.com/2020/10/vim-cmd-commands)
+
+## **Notes**
+
+VmWare <vmid> can be obtained via **vim-cmd vmsvc/getallvms** command
+
+## VmWare clone instructions
+
+1. Create UUID via **python -c "import uuid; print(str(uuid.uuid4()))"**
+2. **mkdir /vmfs/volumes/<ds>/<new_vm_name>**, where <ds>=symlink to datastore directory
+3. CD to above directory and do **vmkfstools -d thin -i <path_to_vmdk_file_to_clone> <new_vm_name>.vmdk**
+4. Copy the corresponding VMX and NVRAM files from the same directory as the VMDK above to <new_vm_name> directory made in step 2 changing the prefix to <new_vm_name> for each
+5. Edit the **<new_vm_name>.vmx** file accordingly:
+   1. Replace all occurrences of <old_vm_name> to <new_vm_name>
+   2. Replace uuid.bios and uuid.location to use the UUID created in step 1
+   3. Replace the last 3 hex digits of ethernet0.generatedAddress with the last 3 hex digits of the UUID
+6. **vim-cmd solo/registervm /vmfs/volumes/<ds>/<new_vm_name>/<new_vm_name>.vmx**
