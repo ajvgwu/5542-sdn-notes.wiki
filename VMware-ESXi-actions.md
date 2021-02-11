@@ -2,7 +2,7 @@
 
 The following table describes how we implement various low-level actions on the VMware ESXi hypervisor platform. The table also provides a reference for how a similar action could be achieved using libvirt/Xen. Click on a link in the "Action" column to view/edit the documentation for that action.
 
-| Action | Description | USING libvirt/Xen  | USING vMWARE ESXI |
+| Action | Description | USING libvirt/Xen  | USING VmWare ESXi |
 |---|---|---|---|
 | [Start VM](vmware-esxi-action-start-vm) | start a given VM that is currently stopped | `virsh start <dom>` / `xl create <dom>` | `vim-cmd vmsvc/power.on <vmid>` |
 | [Restart VM](vmware-esxi-action-restart-vm) | restart a given VM that is currently running | `virsh reboot <dom>` / `xl reboot <dom>`  | `vim-cmd vmsvc/power.reboot <vmid>` |
