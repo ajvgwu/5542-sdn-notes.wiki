@@ -2,12 +2,12 @@
 
 The following table describes how we implement various low-level actions on the VMware ESXi hypervisor platform. The table also provides a reference for how a similar action could be achieved using libvirt/Xen. Click on a link in the "Action" column to view/edit the documentation for that action.
 
-| Action | Description | USING libvirt/Xen |  | USING VmWare ESXi |
+| Action | Description | USING libvirt/Xen | USING VmWare ESXi |
 |---|---|---|---|---|
-| [Start VM](vmware-esxi-action-start-vm) | start a given VM that is currently stopped | `virsh start <dom>` / `xl create <dom>` |  | `vim-cmd vmsvc/power.on <vmid>` |
-| [Restart VM](vmware-esxi-action-restart-vm) | restart a given VM that is currently running | `virsh reboot <dom>` / `xl reboot <dom>` |  | `vim-cmd vmsvc/power.reboot <vmid>` |
-| [Stop VM](vmware-esxi-action-stop-vm) | stop a given VM that is currently running | `virsh shutdown <dom>` / `xl shutdown <dom>` |  | `vim-cmd vmsvc/power.shutdown <vmid>` |
-| [Force-stop VM](vmware-esxi-action-force-stop-vm) | restart a given VM that is currently running | `virsh destroy <dom>` / `xl destroy <dom>` |  | `vim-cmd vmsvc/power.off <vmid>` |
+| [Start VM](vmware-esxi-action-start-vm) | start a given VM that is currently stopped | `virsh start <dom>` / `xl create <dom>` | `vim-cmd vmsvc/power.on <vmid>` |
+| [Restart VM](vmware-esxi-action-restart-vm) | restart a given VM that is currently running | `virsh reboot <dom>` / `xl reboot <dom>` | `vim-cmd vmsvc/power.reboot <vmid>` |
+| [Stop VM](vmware-esxi-action-stop-vm) | stop a given VM that is currently running | `virsh shutdown <dom>` / `xl shutdown <dom>` | `vim-cmd vmsvc/power.shutdown <vmid>` |
+| [Force-stop VM](vmware-esxi-action-force-stop-vm) | restart a given VM that is currently running | `virsh destroy <dom>` / `xl destroy <dom>` | `vim-cmd vmsvc/power.off <vmid>` |
 | [Clone VM](vmware-esxi-action-clone-vm) | create a new VM, given an existing image template | `virt-clone --original <dom> --name <new> --file <newfile.qcow2>` |  | [VmWare clone instructions](#vmware-clone-instructions) |
 | [Add VCPU](vmware-esxi-action-add-vcpu) | add VCPU(s) to a running VM, or increase the configured number of VCPUs of a stopped VM | [Reference](https://earlruby.org/2014/05/increase-a-vms-vcpu-count-with-virsh/) |  | TBD |
 | [Remove VCPU](vmware-esxi-action-remove-vcpu) | remove VCPU(s) from a running VM, or decrease the configured number of VCPUs of a stopped VM | [Reference](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/virtualization_administration_guide/sub-sect-displaying_per_guest_virtual_machine_information-configuring_virtual_cpu_count) |  | TBD |
