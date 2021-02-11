@@ -2,20 +2,20 @@
 
 The following table describes how we implement various low-level actions on the VMware ESXi hypervisor platform. The table also provides a reference for how a similar action could be achieved using libvirt/Xen. Click on a link in the "Action" column to view/edit the documentation for that action.
 
-| Action | Description | USING libvirt/Xen |  | USING vMWARE ESXI |
-|---|---|---|---|---|
-| [Start VM](vmware-esxi-action-start-vm) | start a given VM that is currently stopped | `virsh start <dom>` / `xl create <dom>` |  | `vim-cmd vmsvc/power.on <vmid>` |
-| [Restart VM](vmware-esxi-action-restart-vm) | restart a given VM that is currently running | `virsh reboot <dom>` / `xl reboot <dom>` |  | `vim-cmd vmsvc/power.reboot <vmid>` |
-| [Stop VM](vmware-esxi-action-stop-vm) | stop a given VM that is currently running | `virsh shutdown <dom>` / `xl shutdown <dom>` |  | `vim-cmd vmsvc/power.shutdown <vmid>` |
-| [Force-stop VM](vmware-esxi-action-force-stop-vm) | restart a given VM that is currently running | `virsh destroy <dom>` / `xl destroy <dom>` |  | `vim-cmd vmsvc/power.off <vmid>` |
-| [Clone VM](vmware-esxi-action-clone-vm) | create a new VM, given an existing image template | `virt-clone --original <dom> --name <new> --file <newfile.qcow2>` |  | [VmWare clone instructions](#vmware-clone-instructions) |
+| Action | Description | USING libvirt/Xen  | USING vMWARE ESXI |
+|---|---|---|---|
+| [Start VM](vmware-esxi-action-start-vm) | start a given VM that is currently stopped | `virsh start <dom>` / `xl create <dom>` | `vim-cmd vmsvc/power.on <vmid>` |
+| [Restart VM](vmware-esxi-action-restart-vm) | restart a given VM that is currently running | `virsh reboot <dom>` / `xl reboot <dom>`  | `vim-cmd vmsvc/power.reboot <vmid>` |
+| [Stop VM](vmware-esxi-action-stop-vm) | stop a given VM that is currently running | `virsh shutdown <dom>` / `xl shutdown <dom>` | `vim-cmd vmsvc/power.shutdown <vmid>` |
+| [Force-stop VM](vmware-esxi-action-force-stop-vm) | restart a given VM that is currently running | `virsh destroy <dom>` / `xl destroy <dom>` | `vim-cmd vmsvc/power.off <vmid>` |
+| [Clone VM](vmware-esxi-action-clone-vm) | create a new VM, given an existing image template | `virt-clone --original <dom> --name <new> --file <newfile.qcow2>` | [VmWare clone instructions](#vmware-clone-instructions) |
 | [Add VCPU](vmware-esxi-action-add-vcpu) | add VCPU(s) to a running VM, or increase the configured number of VCPUs of a stopped VM | [Reference](https://earlruby.org/2014/05/increase-a-vms-vcpu-count-with-virsh/) |  | TBD |
 | [Remove VCPU](vmware-esxi-action-remove-vcpu) | remove VCPU(s) from a running VM, or decrease the configured number of VCPUs of a stopped VM | [Reference](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/virtualization_administration_guide/sub-sect-displaying_per_guest_virtual_machine_information-configuring_virtual_cpu_count) |  | TBD |
-| [Increase memory](vmware-esxi-action-increase-mem) | increase memory for a running VM, or increase the configured memory of a stopped VM | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` |  | TBD |
-| [Decrease memory](vmware-esxi-action-decrease-mem) | decrease memory for a running VM, or decrease the configured memory of a stopped VM | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` |  | TBD |
-| [Add switch link](vmware-esxi-action-add-switch-link) | add an additional network link for a Switch VM (e.g., add a new port group for the Switch's VMware switch, configured with the next available VLAN ID) | N/A |  | TBD |
-| [Remove switch link](vmware-esxi-action-remove-switch-link) | remove an existing port group / VLAN and its corresponding network link from the given Switch VM | N/A |  | TBD |
-| [Move host network interface](vmware-esxi-action-move-host-netif) | move a host VM's network interface from one port group (i.e., VMware switch and VLAN ID) to another | N/A |  | TBD |
+| [Increase memory](vmware-esxi-action-increase-mem) | increase memory for a running VM, or increase the configured memory of a stopped VM | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` | TBD |
+| [Decrease memory](vmware-esxi-action-decrease-mem) | decrease memory for a running VM, or decrease the configured memory of a stopped VM | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` | TBD |
+| [Add switch link](vmware-esxi-action-add-switch-link) | add an additional network link for a Switch VM (e.g., add a new port group for the Switch's VMware switch, configured with the next available VLAN ID) | N/A | TBD |
+| [Remove switch link](vmware-esxi-action-remove-switch-link) | remove an existing port group / VLAN and its corresponding network link from the given Switch VM | N/A | TBD |
+| [Move host network interface](vmware-esxi-action-move-host-netif) | move a host VM's network interface from one port group (i.e., VMware switch and VLAN ID) to another | N/A | TBD |
 
 
 ## References
