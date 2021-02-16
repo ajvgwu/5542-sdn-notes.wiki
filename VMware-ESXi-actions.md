@@ -15,7 +15,7 @@ The following table describes how we implement various low-level actions on the 
 | [Decrease memory](vmware-esxi-action-decrease-mem) | decrease memory for a running VM, or decrease the configured memory of a stopped VM | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` | [Change VmWare VM configuration](#vmware-edit-vm-configuration) |
 | [Add switch link](vmware-esxi-action-add-switch-link) | add an additional network link for a Switch VM (e.g., add a new port group for the Switch's VMware switch, configured with the next available VLAN ID) | N/A | [Reference](https://kb.vmware.com/s/article/1000258) |
 | [Remove switch link](vmware-esxi-action-remove-switch-link) | remove an existing port group / VLAN and its corresponding network link from the given Switch VM | N/A | [Reference](https://kb.vmware.com/s/article/1000258) |
-| [Move host network interface](vmware-esxi-action-move-host-netif) | move a host VM's network interface from one port group (i.e., VMware switch and VLAN ID) to another | N/A | [Reference](https://kb.vmware.com/s/article/1000258) |
+| [Move host network interface](vmware-esxi-action-move-host-netif) | move a host VM's network interface from one port group (i.e., VMware switch and VLAN ID) to another | N/A | TBD |
 
 
 ## References
