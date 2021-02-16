@@ -45,6 +45,6 @@ VmWare `<vmid>` can be obtained via **vim-cmd vmsvc/getallvms** command
 
 1. Shutdown VM
 2. Edit VMX file for VM and make changes to VM properties
-   Change _**numvcpus**_ property to change the number of VCPUs allocated to the VM
-   Change _**memSize**_ property to change the allocated memory for the VM
+*    Change _**numvcpus**_ property to change the number of VCPUs allocated to the VM
+*    Change _**memSize**_ property to change the allocated memory for the VM
 3. Reboot VM with new properties
