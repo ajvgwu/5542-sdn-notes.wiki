@@ -4,8 +4,8 @@ The following table describes how we implement various low-level actions on the 
 
 | Action | Description | USING libvirt/Xen  | USING VmWare ESXi | USING VmWare PowerCLI |
 |---|---|---|---|---|
-| [Start VM](vmware-esxi-action-start-vm) | start a given VM that is currently stopped | `virsh start <dom>` / `xl create <dom>` | `vim-cmd vmsvc/power.on <vmid>` | Get-VM <vm> | Start-VM |
-| [Restart VM](vmware-esxi-action-restart-vm) | restart a given VM that is currently running | `virsh reboot <dom>` / `xl reboot <dom>`  | `vim-cmd vmsvc/power.reboot <vmid>` | Restart-VMGuest <vm> |
+| [Start VM](vmware-esxi-action-start-vm) | start a given VM that is currently stopped | `virsh start <dom>` / `xl create <dom>` | `vim-cmd vmsvc/power.on <vmid>` | `Get-VM <vm> | Start-VM` |
+| [Restart VM](vmware-esxi-action-restart-vm) | restart a given VM that is currently running | `virsh reboot <dom>` / `xl reboot <dom>`  | `vim-cmd vmsvc/power.reboot <vmid>` | `Restart-VMGuest <vm>` |
 | [Stop VM](vmware-esxi-action-stop-vm) | stop a given VM that is currently running | `virsh shutdown <dom>` / `xl shutdown <dom>` | `vim-cmd vmsvc/power.shutdown <vmid>` |
 | [Force-stop VM](vmware-esxi-action-force-stop-vm) | restart a given VM that is currently running | `virsh destroy <dom>` / `xl destroy <dom>` | `vim-cmd vmsvc/power.off <vmid>` |
 | [Clone VM](vmware-esxi-action-clone-vm) | create a new VM, given an existing image template | `virt-clone --original <dom> --name <new> --file <newfile.qcow2>` | [VmWare clone instructions](#vmware-clone-instructions) |
