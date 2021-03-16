@@ -14,8 +14,8 @@ The following table describes how we implement various low-level actions on the 
 | [Increase memory](vmware-esxi-action-increase-mem) | increase memory for a running VM, or increase the configured memory of a stopped VM | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` | [Change VmWare VM configuration](#vmware-edit-vm-configuration) | `Get-VM <vm> \| set-VM MemoryGB <#>` |
 | [Decrease memory](vmware-esxi-action-decrease-mem) | decrease memory for a running VM, or decrease the configured memory of a stopped VM | `virsh setmem <dom> <mem> {--config / --live}` / `xl mem-set <dom> <mem>` | [Change VmWare VM configuration](#vmware-edit-vm-configuration) | `Get-VM <vm> \| set-VM MemoryGB <#>` |
 | [Add switch link](vmware-esxi-action-add-switch-link) | add an additional network link for a Switch VM (e.g., add a new port group for the Switch's VMware switch, configured with the next available VLAN ID) | N/A | [Reference](#vmware-network-setup) | [Reference](https://www.vmwareblog.org/powercli-fast-easy-way-set-virtual-networks-vmware-esxi-6-5/) |
-| [Remove switch link](vmware-esxi-action-remove-switch-link) | remove an existing port group / VLAN and its corresponding network link from the given Switch VM | N/A | [Reference](#vmware-network-setup) |
-| [Move host network interface](vmware-esxi-action-move-host-netif) | move a host VM's network interface from one port group (i.e., VMware switch and VLAN ID) to another | N/A | [Reference](#vmware-network-setup) |
+| [Remove switch link](vmware-esxi-action-remove-switch-link) | remove an existing port group / VLAN and its corresponding network link from the given Switch VM | N/A | [Reference](#vmware-network-setup) | [Reference](https://www.vmwareblog.org/powercli-fast-easy-way-set-virtual-networks-vmware-esxi-6-5/) |
+| [Move host network interface](vmware-esxi-action-move-host-netif) | move a host VM's network interface from one port group (i.e., VMware switch and VLAN ID) to another | N/A | [Reference](#vmware-network-setup) | [Reference](https://www.vmwareblog.org/powercli-fast-easy-way-set-virtual-networks-vmware-esxi-6-5/) |
 
 
 ## References
