@@ -39,7 +39,7 @@ VmWare `<vmid>` can be obtained via **vim-cmd vmsvc/getallvms** command
    1. Replace all occurrences of <old_vm_name> to <new_vm_name>
    2. Replace uuid.bios and uuid.location to use the UUID created in step 1
    3. Replace the last 3 hex digits of ethernet0.generatedAddress with the last 3 hex digits of the UUID
-6. **vim-cmd solo/registervm /vmfs/volumes/<ds>/<new_vm_name>/<new_vm_name>.vmx**
+6. `vim-cmd solo/registervm /vmfs/volumes/<ds>/<new_vm_name>/<new_vm_name>.vmx`
 
 ## VmWare edit VM Configuration
 
