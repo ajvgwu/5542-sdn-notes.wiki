@@ -32,7 +32,7 @@ VmWare `<vmid>` can be obtained via **vim-cmd vmsvc/getallvms** command
 ## VmWare clone instructions
 
 1. Create UUID via **python -c "import uuid; print(str(uuid.uuid4()))"**
-2. **mkdir /vmfs/volumes/<ds>/<new_vm_name>**, where <ds>=symlink to datastore directory
+2. `mkdir /vmfs/volumes/<ds>/<new_vm_name>, where <ds>=symlink to datastore directory`
 3. CD to above directory and do **vmkfstools -d thin -i <path_to_vmdk_file_to_clone> <new_vm_name>.vmdk**
 4. Copy the corresponding VMX and NVRAM files from the same directory as the VMDK above to <new_vm_name> directory made in step 2 changing the prefix to <new_vm_name> for each
 5. Edit the **<new_vm_name>.vmx** file accordingly:
